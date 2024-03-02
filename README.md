@@ -4,7 +4,37 @@ Hi 👋 My name is Bitu Kumar Sha
 Web Developer and Python enthusiast.
 ------------------------------------
 
-I've been learning code for 5 years firstly I started to code in python then after some time some experts told me to learn how the website works so in this way I started to learn HTML. Going forward I learned CSS and Javascript and also made many projects in web development and also some projects in python.
+# Coding Journey
+
+I have dedicated the past five years to honing my programming skills, embarking on a journey that began with Python and expanded into web development. This evolution was fueled by a desire to understand the intricacies of websites and build dynamic, engaging projects.
+
+## Python Foundation
+
+My coding journey commenced with Python, a versatile and powerful language. Over time, I delved into its syntax, libraries, and frameworks, gaining a solid foundation for various applications.
+
+## Venturing into Web Development
+
+Recognizing the importance of web technologies, I took the initiative to explore HTML, CSS, and JavaScript. This trio forms the backbone of modern web development, allowing me to craft interactive and visually appealing websites.
+
+### HTML Mastery
+
+HTML became my tool for structuring content on the web. Understanding the importance of semantic markup, I learned to create well-organized and accessible documents, laying the groundwork for user-friendly interfaces.
+
+### Stylish Designs with CSS
+
+To enhance the user experience, I embraced CSS for styling and layout. This journey involved mastering responsive design principles, ensuring that my projects not only functioned seamlessly but also looked polished across various devices.
+
+### Dynamic Interactions with JavaScript
+
+JavaScript added a layer of dynamism to my projects. From interactive user interfaces to asynchronous operations, I leveraged JavaScript to create engaging and responsive web applications.
+
+## Project Milestones
+
+Throughout this learning journey, I have undertaken numerous projects, both in web development and Python. These projects have not only deepened my understanding of coding concepts but have also provided practical, hands-on experience in bringing ideas to life.
+
+As I continue to evolve as a developer, my commitment to staying abreast of emerging technologies remains unwavering. Whether in Python or web development, I am passionate about crafting solutions that push the boundaries of what is possible in the digital realm.
+
+> "Learning is not attained by chance; it must be sought for with ardor and attended to with diligence." - Abigail Adams
 
 * 🌍  I'm based in India
 * 🖥️  See my portfolio at [http://bitu467.github.io/portfolio/](http://bitu467.github.io/portfolio/)
